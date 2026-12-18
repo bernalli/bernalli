@@ -1,6 +1,6 @@
 # Samuele
 
-Independent developer focused on self-custodial cryptography, offline-verifiable formats, and focused native tools.
+Independent builder & architect working on Ethereum self-custody and post-quantum primitives. Open to grants, funded R&D collaborations, and product/protocol roles.
 
 ## Main projects
 
