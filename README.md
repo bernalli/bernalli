@@ -7,7 +7,7 @@ Independent builder and architect working on Ethereum self-custody and post-quan
 - **[glaux](https://github.com/glaux-eth/glaux)** `v0.14.0` — Personal EVM smart account with one `CREATE2` address across chains, FIPS 205 `SLH-DSA` recovery authority, and an offline recovery web app with log-free capsules ([`@glaux-eth/sdk`](https://www.npmjs.com/package/@glaux-eth/sdk), unaudited, 4 Sepolia testnets).
 - **[pq-stark-prover](https://github.com/glaux-eth/pq-stark-prover)** `v1.2.0` — Transparent hash-based STARK prover and EVM verifier across 6 signature schemes, `Fp4Compact128 V2` within Osaka's `16.78M` gas cap, 128 `SLH-DSA` signatures in [one Mainnet tx](https://etherscan.io/tx/0x7cd002451fa8a1f11860d078981096d83e86a76acc7f07d5939ed9c300690a32), and Zero-DKG STARK Quorums ([ERC-8569](https://ethereum-magicians.org/t/erc-8569-threshold-quorum-verifiers/30833)).
 - **[attest](https://github.com/bernalli/attest)** `v0.9.8` — Self-contained cryptographic proof-of-purchase receipts verifiable offline ([browser verifier](https://attest-receipts.org/)).
-- **PORS-S1** *(private preview)* — Stateless, hash-based signature scheme with compact signatures and configurable hash instantiations for both on-chain and off-chain systems.
+- **[pors-s1](https://github.com/bernalli/pors-s1)** `v0.1.0` — Limited-use stateless hash-based signature scheme with compact signatures and configurable hash instantiations for commodity hardware and the EVM (experimental, unaudited).
 
 ## In development (not yet public)
 
